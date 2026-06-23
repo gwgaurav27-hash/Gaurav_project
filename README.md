@@ -1,1 +1,3 @@
-# Gaurav_project
+# AI Face Recognition Attendance System — n8n + CompreFace
+
+A complete, self-hosted attendance system: students enroll their face once, then scan it daily to mark attendance...
